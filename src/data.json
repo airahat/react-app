@@ -1,0 +1,23 @@
+[
+{"id" : 1,
+"name" : "John Doe",
+"age" : 30,
+"email" : "abc@gmail.com"
+},
+{"id" : 2,
+"name" : "Robert Bruce",
+"age" : 25,
+"email" : "robert@gmail.com"
+},
+{"id" : 3,
+"name" : "Max Payne",
+"age" :28,
+"email" : "max@gmail.com"
+},
+{"id" : 4,
+"name" : "Ezio Auditore",
+"age" :35,
+"email" : "brotherhood@gmail.com"
+}
+
+]
